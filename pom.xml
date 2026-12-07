@@ -12,16 +12,10 @@
     <artifactId>my-pet-clinic</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>my-pet-clinic</name>
-    <packaging>pom</packaging>
-    <modules>
-        <module>my-pet-clinic-data</module>
-        <module>my-pet-clinic-web</module>
-    </modules>
     <description>my-pet-clinic</description>
 
     <properties>
         <java.version>17</java.version>
-        <jaxb.version>2.3.0</jaxb.version>
     </properties>
     <dependencies>
             <dependency>
