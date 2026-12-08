@@ -1,6 +1,7 @@
 package guru.springframework.mypetclinic.model;
 
-public class Person {
+public class Person extends BaseEntity {
+
     private String first_name;
     private String last_name;
 
