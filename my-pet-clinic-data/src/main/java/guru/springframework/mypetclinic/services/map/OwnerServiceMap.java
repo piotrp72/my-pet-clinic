@@ -2,9 +2,10 @@ package guru.springframework.mypetclinic.services.map;
 
 import guru.springframework.mypetclinic.model.Owner;
 import guru.springframework.mypetclinic.services.OwnerService;
-
+import org.springframework.stereotype.Service;
 import java.util.Set;
 
+@Service
 public class OwnerServiceMap extends AbstractMapService<Owner, Long> implements OwnerService {
 
     @Override
