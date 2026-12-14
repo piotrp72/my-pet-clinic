@@ -32,4 +32,11 @@ class MyPetClinicApplicationTests {
         assertTrue(renderedTemplate.contains("<h1>List of Vets</h1>"));
     }
 
+    @Test
+    void ownerIndexTemplateRenders() {
+        String renderedTemplate = templateEngine.process("owners/index", new Context());
+
+        assertTrue(renderedTemplate.contains("<h1>List of Owners</h1>"));
+    }
+
 }
